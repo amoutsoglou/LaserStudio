@@ -1,0 +1,19 @@
+# Build output (το .exe ανεβαίνει ως Release, όχι στο repo)
+build/
+dist/
+*.exe
+*.pkg
+*.toc
+
+# Python
+__pycache__/
+*.pyc
+
+# Τοπικά αντίγραφα ασφαλείας
+backup_v1/
+backup_v2_before_ui/
+backup*/
+
+# Προσωρινά
+*.tmp
+*.log
